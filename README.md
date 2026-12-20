@@ -299,6 +299,14 @@ flowchart TB
 
 ---
 
+### Check the .NET SDK on Windows
+- Open a new terminal in VS Code.
+- Run `dotnet --list-sdks`.
+- Look for a version that starts with `10.0`.
+- If you do not see one, install the .NET 10 SDK.
+- Close and reopen VS Code.
+- Open a new terminal and run the check again.
+
 ## How you work on an issue
 
 ```mermaid
