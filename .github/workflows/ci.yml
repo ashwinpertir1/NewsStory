@@ -24,9 +24,19 @@ jobs:
       - run: dotnet format --verify-no-changes --no-restore
       - name: Test with coverage (Testcontainers uses the runner's Docker)
         run: dotnet test --no-build -c Release --collect:"XPlat Code Coverage" --logger trx --results-directory TestResults
-      - uses: actions/upload-artifact@v4
+
+      - name: Publish backend test summary
         if: always()
-        with: { name: test-results, path: TestResults }
+        shell: pwsh
+        run: ./.github/scripts/test-summary.ps1
+
+      - name: Upload backend test results and coverage
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: test-results
+          path: TestResults
+          if-no-files-found: warn
 
   frontend:
     runs-on: ubuntu-latest
@@ -39,7 +49,10 @@ jobs:
           cache: npm
           cache-dependency-path: web/newssnap-web/package-lock.json
       - run: npm ci
-      # Add `npx ng lint` here after `ng add angular-eslint` (see the CI issue)
+
+      - name: Lint Angular TypeScript and HTML
+        run: npx ng lint
+
       - run: npx ng test --watch=false --browsers=ChromeHeadless
       - run: npx ng build --configuration production
 
