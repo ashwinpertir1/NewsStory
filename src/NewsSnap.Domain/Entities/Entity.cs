@@ -1,0 +1,16 @@
+using NewsSnap.Domain.Events;
+
+namespace NewsSnap.Domain.Entities;
+
+public abstract class Entity
+{
+    private readonly List<IDomainEvent> _domainEvents = new();
+
+    public Guid Id { get; protected set; } = Guid.NewGuid();
+
+    public IReadOnlyCollection<IDomainEvent> DomainEvents => _domainEvents.AsReadOnly();
+
+    protected void Raise(IDomainEvent domainEvent) => _domainEvents.Add(domainEvent);
+
+    public void ClearDomainEvents() => _domainEvents.Clear();
+}
