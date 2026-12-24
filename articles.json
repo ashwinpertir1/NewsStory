@@ -1,0 +1,15 @@
+New-Item -ItemType Directory -Force -Path .\data | Out-Null
+
+$json = @'
+[
+  { "Id": 1, "Headline": "India announces new education policy" },
+  { "Id": 2, "Headline": "New education policy announced in India" },
+  { "Id": 3, "Headline": "India wins cricket match" }
+]
+'@
+
+[System.IO.File]::WriteAllText(
+    (Join-Path (Get-Location) "data\articles.json"),
+    $json,
+    [System.Text.UTF8Encoding]::new($false)
+)

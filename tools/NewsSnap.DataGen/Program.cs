@@ -37,8 +37,39 @@ switch (command)
         Console.WriteLine($"Generated {readers.Count} readers and {interactions.Count} interactions using seed {seed}.");
         break;
 
+    case "pairs":
+        string inputPath = GetOption(args, "--input") ?? Path.Combine("data", "articles.json");
+        int maxPairs = int.TryParse(GetOption(args, "--max-pairs"), out int parsedMax) ? parsedMax : 500;
+        string outputPath = Path.Combine("data", "pairs.csv");
+
+        if (!File.Exists(inputPath))
+        {
+            Console.Error.WriteLine($"Article input not found at '{inputPath}'.");
+            Environment.ExitCode = 1;
+            break;
+        }
+
+        string json = File.ReadAllText(inputPath);
+        var articles = JsonSerializer.Deserialize<List<ArticleRecord>>(json) ?? [];
+        int exportedCount = ArticlePairExporter.ExportPairsCsv(articles, outputPath, maxPairs, seed);
+
+        Console.WriteLine($"Exported {exportedCount} article pairs to {Path.GetFullPath(outputPath)}.");
+        break;
+
     default:
         Console.Error.WriteLine($"NewsSnap.DataGen: '{command}' is not implemented yet. See ISSUES_TRACKER.md.");
         Environment.ExitCode = 1;
         break;
+}
+
+static string? GetOption(string[] args, string name)
+{
+    for (int i = 0; i < args.Length - 1; i++)
+    {
+        if (args[i].Equals(name, StringComparison.OrdinalIgnoreCase))
+        {
+            return args[i + 1];
+        }
+    }
+    return null;
 }

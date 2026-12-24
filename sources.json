@@ -1,0 +1,38 @@
+[
+  {
+    "name": "BBC World",
+    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+    "language": "en",
+    "category": "World"
+  },
+  {
+    "name": "BBC Technology",
+    "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+    "language": "en",
+    "category": "Technology"
+  },
+  {
+    "name": "BBC Business",
+    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+    "language": "en",
+    "category": "Business"
+  },
+  {
+    "name": "BBC Hindi",
+    "url": "https://feeds.bbci.co.uk/hindi/rss.xml",
+    "language": "hi",
+    "category": "General"
+  },
+  {
+    "name": "DW Hindi",
+    "url": "https://rss.dw.com/xml/rss-hi-all",
+    "language": "hi",
+    "category": "World"
+  },
+  {
+    "name": "The Guardian World",
+    "url": "https://www.theguardian.com/world/rss",
+    "language": "en",
+    "category": "World"
+  }
+]
