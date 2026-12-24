@@ -1,0 +1,38 @@
+# .NET build artifacts
+**/bin/
+**/obj/
+**/TestResults/
+**/publish/
+
+# Node.js dependencies and Angular build outputs
+**/node_modules/
+**/dist/
+**/.angular/
+
+# IDE files
+**/.vs/
+**/.vscode/
+**/.idea/
+**/*.user
+**/*.suo
+
+# Git metadata
+.git/
+.github/
+.gitignore
+
+# Environment variables and local secrets
+**/.env
+**/.env.*
+!**/.env.example
+**/*.pfx
+**/*.key
+
+# Logs and temporary files
+**/*.log
+**/*.tmp
+**/*.bak
+
+# Operating system files
+**/Thumbs.db
+**/.DS_Store
