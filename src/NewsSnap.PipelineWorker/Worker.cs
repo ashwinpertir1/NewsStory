@@ -1,4 +1,5 @@
 using System.Text.Json;
+
 using NewsSnap.PipelineWorker.Models;
 namespace NewsSnap.PipelineWorker;
 

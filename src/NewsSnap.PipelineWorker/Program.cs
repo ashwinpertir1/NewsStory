@@ -1,4 +1,5 @@
 using Microsoft.EntityFrameworkCore;
+
 using NewsSnap.PipelineWorker;
 using NewsSnap.PipelineWorker.Data;
 using NewsSnap.PipelineWorker.Services;
