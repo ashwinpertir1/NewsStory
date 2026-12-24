@@ -1,0 +1,3502 @@
+[
+  {
+    "Id": 1,
+    "Name": "Reader1",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 2,
+    "Name": "Reader2",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 3,
+    "Name": "Reader3",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 4,
+    "Name": "Reader4",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 5,
+    "Name": "Reader5",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 6,
+    "Name": "Reader6",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 7,
+    "Name": "Reader7",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 8,
+    "Name": "Reader8",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 9,
+    "Name": "Reader9",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 10,
+    "Name": "Reader10",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 11,
+    "Name": "Reader11",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 12,
+    "Name": "Reader12",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 13,
+    "Name": "Reader13",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 14,
+    "Name": "Reader14",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 15,
+    "Name": "Reader15",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 16,
+    "Name": "Reader16",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 17,
+    "Name": "Reader17",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 18,
+    "Name": "Reader18",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 19,
+    "Name": "Reader19",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 20,
+    "Name": "Reader20",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 21,
+    "Name": "Reader21",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 22,
+    "Name": "Reader22",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 23,
+    "Name": "Reader23",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 24,
+    "Name": "Reader24",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 25,
+    "Name": "Reader25",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 26,
+    "Name": "Reader26",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 27,
+    "Name": "Reader27",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 28,
+    "Name": "Reader28",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 29,
+    "Name": "Reader29",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 30,
+    "Name": "Reader30",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 31,
+    "Name": "Reader31",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 32,
+    "Name": "Reader32",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 33,
+    "Name": "Reader33",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 34,
+    "Name": "Reader34",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 35,
+    "Name": "Reader35",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 36,
+    "Name": "Reader36",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 37,
+    "Name": "Reader37",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 38,
+    "Name": "Reader38",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 39,
+    "Name": "Reader39",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 40,
+    "Name": "Reader40",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 41,
+    "Name": "Reader41",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 42,
+    "Name": "Reader42",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 43,
+    "Name": "Reader43",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 44,
+    "Name": "Reader44",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 45,
+    "Name": "Reader45",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 46,
+    "Name": "Reader46",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 47,
+    "Name": "Reader47",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 48,
+    "Name": "Reader48",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 49,
+    "Name": "Reader49",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 50,
+    "Name": "Reader50",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 51,
+    "Name": "Reader51",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 52,
+    "Name": "Reader52",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 53,
+    "Name": "Reader53",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 54,
+    "Name": "Reader54",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 55,
+    "Name": "Reader55",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 56,
+    "Name": "Reader56",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 57,
+    "Name": "Reader57",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 58,
+    "Name": "Reader58",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 59,
+    "Name": "Reader59",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 60,
+    "Name": "Reader60",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 61,
+    "Name": "Reader61",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 62,
+    "Name": "Reader62",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 63,
+    "Name": "Reader63",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 64,
+    "Name": "Reader64",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 65,
+    "Name": "Reader65",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 66,
+    "Name": "Reader66",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 67,
+    "Name": "Reader67",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 68,
+    "Name": "Reader68",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 69,
+    "Name": "Reader69",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 70,
+    "Name": "Reader70",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 71,
+    "Name": "Reader71",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 72,
+    "Name": "Reader72",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 73,
+    "Name": "Reader73",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 74,
+    "Name": "Reader74",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 75,
+    "Name": "Reader75",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 76,
+    "Name": "Reader76",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 77,
+    "Name": "Reader77",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 78,
+    "Name": "Reader78",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 79,
+    "Name": "Reader79",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 80,
+    "Name": "Reader80",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 81,
+    "Name": "Reader81",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 82,
+    "Name": "Reader82",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 83,
+    "Name": "Reader83",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 84,
+    "Name": "Reader84",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 85,
+    "Name": "Reader85",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 86,
+    "Name": "Reader86",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 87,
+    "Name": "Reader87",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 88,
+    "Name": "Reader88",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 89,
+    "Name": "Reader89",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 90,
+    "Name": "Reader90",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 91,
+    "Name": "Reader91",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 92,
+    "Name": "Reader92",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 93,
+    "Name": "Reader93",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 94,
+    "Name": "Reader94",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 95,
+    "Name": "Reader95",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 96,
+    "Name": "Reader96",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 97,
+    "Name": "Reader97",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 98,
+    "Name": "Reader98",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 99,
+    "Name": "Reader99",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 100,
+    "Name": "Reader100",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 101,
+    "Name": "Reader101",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 102,
+    "Name": "Reader102",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 103,
+    "Name": "Reader103",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 104,
+    "Name": "Reader104",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 105,
+    "Name": "Reader105",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 106,
+    "Name": "Reader106",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 107,
+    "Name": "Reader107",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 108,
+    "Name": "Reader108",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 109,
+    "Name": "Reader109",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 110,
+    "Name": "Reader110",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 111,
+    "Name": "Reader111",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 112,
+    "Name": "Reader112",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 113,
+    "Name": "Reader113",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 114,
+    "Name": "Reader114",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 115,
+    "Name": "Reader115",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 116,
+    "Name": "Reader116",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 117,
+    "Name": "Reader117",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 118,
+    "Name": "Reader118",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 119,
+    "Name": "Reader119",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 120,
+    "Name": "Reader120",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 121,
+    "Name": "Reader121",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 122,
+    "Name": "Reader122",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 123,
+    "Name": "Reader123",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 124,
+    "Name": "Reader124",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 125,
+    "Name": "Reader125",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 126,
+    "Name": "Reader126",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 127,
+    "Name": "Reader127",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 128,
+    "Name": "Reader128",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 129,
+    "Name": "Reader129",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 130,
+    "Name": "Reader130",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 131,
+    "Name": "Reader131",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 132,
+    "Name": "Reader132",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 133,
+    "Name": "Reader133",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 134,
+    "Name": "Reader134",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 135,
+    "Name": "Reader135",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 136,
+    "Name": "Reader136",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 137,
+    "Name": "Reader137",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 138,
+    "Name": "Reader138",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 139,
+    "Name": "Reader139",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 140,
+    "Name": "Reader140",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 141,
+    "Name": "Reader141",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 142,
+    "Name": "Reader142",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 143,
+    "Name": "Reader143",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 144,
+    "Name": "Reader144",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 145,
+    "Name": "Reader145",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 146,
+    "Name": "Reader146",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 147,
+    "Name": "Reader147",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 148,
+    "Name": "Reader148",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 149,
+    "Name": "Reader149",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 150,
+    "Name": "Reader150",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 151,
+    "Name": "Reader151",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 152,
+    "Name": "Reader152",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 153,
+    "Name": "Reader153",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 154,
+    "Name": "Reader154",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 155,
+    "Name": "Reader155",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 156,
+    "Name": "Reader156",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 157,
+    "Name": "Reader157",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 158,
+    "Name": "Reader158",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 159,
+    "Name": "Reader159",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 160,
+    "Name": "Reader160",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 161,
+    "Name": "Reader161",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 162,
+    "Name": "Reader162",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 163,
+    "Name": "Reader163",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 164,
+    "Name": "Reader164",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 165,
+    "Name": "Reader165",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 166,
+    "Name": "Reader166",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 167,
+    "Name": "Reader167",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 168,
+    "Name": "Reader168",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 169,
+    "Name": "Reader169",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 170,
+    "Name": "Reader170",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 171,
+    "Name": "Reader171",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 172,
+    "Name": "Reader172",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 173,
+    "Name": "Reader173",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 174,
+    "Name": "Reader174",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 175,
+    "Name": "Reader175",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 176,
+    "Name": "Reader176",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 177,
+    "Name": "Reader177",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 178,
+    "Name": "Reader178",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 179,
+    "Name": "Reader179",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 180,
+    "Name": "Reader180",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 181,
+    "Name": "Reader181",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 182,
+    "Name": "Reader182",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 183,
+    "Name": "Reader183",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 184,
+    "Name": "Reader184",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 185,
+    "Name": "Reader185",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 186,
+    "Name": "Reader186",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 187,
+    "Name": "Reader187",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 188,
+    "Name": "Reader188",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 189,
+    "Name": "Reader189",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 190,
+    "Name": "Reader190",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 191,
+    "Name": "Reader191",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 192,
+    "Name": "Reader192",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 193,
+    "Name": "Reader193",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 194,
+    "Name": "Reader194",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 195,
+    "Name": "Reader195",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 196,
+    "Name": "Reader196",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 197,
+    "Name": "Reader197",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 198,
+    "Name": "Reader198",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 199,
+    "Name": "Reader199",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 200,
+    "Name": "Reader200",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 201,
+    "Name": "Reader201",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 202,
+    "Name": "Reader202",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 203,
+    "Name": "Reader203",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 204,
+    "Name": "Reader204",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 205,
+    "Name": "Reader205",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 206,
+    "Name": "Reader206",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 207,
+    "Name": "Reader207",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 208,
+    "Name": "Reader208",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 209,
+    "Name": "Reader209",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 210,
+    "Name": "Reader210",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 211,
+    "Name": "Reader211",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 212,
+    "Name": "Reader212",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 213,
+    "Name": "Reader213",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 214,
+    "Name": "Reader214",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 215,
+    "Name": "Reader215",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 216,
+    "Name": "Reader216",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 217,
+    "Name": "Reader217",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 218,
+    "Name": "Reader218",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 219,
+    "Name": "Reader219",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 220,
+    "Name": "Reader220",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 221,
+    "Name": "Reader221",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 222,
+    "Name": "Reader222",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 223,
+    "Name": "Reader223",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 224,
+    "Name": "Reader224",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 225,
+    "Name": "Reader225",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 226,
+    "Name": "Reader226",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 227,
+    "Name": "Reader227",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 228,
+    "Name": "Reader228",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 229,
+    "Name": "Reader229",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 230,
+    "Name": "Reader230",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 231,
+    "Name": "Reader231",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 232,
+    "Name": "Reader232",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 233,
+    "Name": "Reader233",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 234,
+    "Name": "Reader234",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 235,
+    "Name": "Reader235",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 236,
+    "Name": "Reader236",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 237,
+    "Name": "Reader237",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 238,
+    "Name": "Reader238",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 239,
+    "Name": "Reader239",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 240,
+    "Name": "Reader240",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 241,
+    "Name": "Reader241",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 242,
+    "Name": "Reader242",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 243,
+    "Name": "Reader243",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 244,
+    "Name": "Reader244",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 245,
+    "Name": "Reader245",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 246,
+    "Name": "Reader246",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 247,
+    "Name": "Reader247",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 248,
+    "Name": "Reader248",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 249,
+    "Name": "Reader249",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 250,
+    "Name": "Reader250",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 251,
+    "Name": "Reader251",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 252,
+    "Name": "Reader252",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 253,
+    "Name": "Reader253",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 254,
+    "Name": "Reader254",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 255,
+    "Name": "Reader255",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 256,
+    "Name": "Reader256",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 257,
+    "Name": "Reader257",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 258,
+    "Name": "Reader258",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 259,
+    "Name": "Reader259",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 260,
+    "Name": "Reader260",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 261,
+    "Name": "Reader261",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 262,
+    "Name": "Reader262",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 263,
+    "Name": "Reader263",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 264,
+    "Name": "Reader264",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 265,
+    "Name": "Reader265",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 266,
+    "Name": "Reader266",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 267,
+    "Name": "Reader267",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 268,
+    "Name": "Reader268",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 269,
+    "Name": "Reader269",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 270,
+    "Name": "Reader270",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 271,
+    "Name": "Reader271",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 272,
+    "Name": "Reader272",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 273,
+    "Name": "Reader273",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 274,
+    "Name": "Reader274",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 275,
+    "Name": "Reader275",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 276,
+    "Name": "Reader276",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 277,
+    "Name": "Reader277",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 278,
+    "Name": "Reader278",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 279,
+    "Name": "Reader279",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 280,
+    "Name": "Reader280",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 281,
+    "Name": "Reader281",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 282,
+    "Name": "Reader282",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 283,
+    "Name": "Reader283",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 284,
+    "Name": "Reader284",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 285,
+    "Name": "Reader285",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 286,
+    "Name": "Reader286",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 287,
+    "Name": "Reader287",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 288,
+    "Name": "Reader288",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 289,
+    "Name": "Reader289",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 290,
+    "Name": "Reader290",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 291,
+    "Name": "Reader291",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 292,
+    "Name": "Reader292",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 293,
+    "Name": "Reader293",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 294,
+    "Name": "Reader294",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 295,
+    "Name": "Reader295",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 296,
+    "Name": "Reader296",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 297,
+    "Name": "Reader297",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 298,
+    "Name": "Reader298",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 299,
+    "Name": "Reader299",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 300,
+    "Name": "Reader300",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 301,
+    "Name": "Reader301",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 302,
+    "Name": "Reader302",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 303,
+    "Name": "Reader303",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 304,
+    "Name": "Reader304",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 305,
+    "Name": "Reader305",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 306,
+    "Name": "Reader306",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 307,
+    "Name": "Reader307",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 308,
+    "Name": "Reader308",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 309,
+    "Name": "Reader309",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 310,
+    "Name": "Reader310",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 311,
+    "Name": "Reader311",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 312,
+    "Name": "Reader312",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 313,
+    "Name": "Reader313",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 314,
+    "Name": "Reader314",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 315,
+    "Name": "Reader315",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 316,
+    "Name": "Reader316",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 317,
+    "Name": "Reader317",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 318,
+    "Name": "Reader318",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 319,
+    "Name": "Reader319",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 320,
+    "Name": "Reader320",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 321,
+    "Name": "Reader321",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 322,
+    "Name": "Reader322",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 323,
+    "Name": "Reader323",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 324,
+    "Name": "Reader324",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 325,
+    "Name": "Reader325",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 326,
+    "Name": "Reader326",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 327,
+    "Name": "Reader327",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 328,
+    "Name": "Reader328",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 329,
+    "Name": "Reader329",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 330,
+    "Name": "Reader330",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 331,
+    "Name": "Reader331",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 332,
+    "Name": "Reader332",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 333,
+    "Name": "Reader333",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 334,
+    "Name": "Reader334",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 335,
+    "Name": "Reader335",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 336,
+    "Name": "Reader336",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 337,
+    "Name": "Reader337",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 338,
+    "Name": "Reader338",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 339,
+    "Name": "Reader339",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 340,
+    "Name": "Reader340",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 341,
+    "Name": "Reader341",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 342,
+    "Name": "Reader342",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 343,
+    "Name": "Reader343",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 344,
+    "Name": "Reader344",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 345,
+    "Name": "Reader345",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 346,
+    "Name": "Reader346",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 347,
+    "Name": "Reader347",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 348,
+    "Name": "Reader348",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 349,
+    "Name": "Reader349",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 350,
+    "Name": "Reader350",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 351,
+    "Name": "Reader351",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 352,
+    "Name": "Reader352",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 353,
+    "Name": "Reader353",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 354,
+    "Name": "Reader354",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 355,
+    "Name": "Reader355",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 356,
+    "Name": "Reader356",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 357,
+    "Name": "Reader357",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 358,
+    "Name": "Reader358",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 359,
+    "Name": "Reader359",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 360,
+    "Name": "Reader360",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 361,
+    "Name": "Reader361",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 362,
+    "Name": "Reader362",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 363,
+    "Name": "Reader363",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 364,
+    "Name": "Reader364",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 365,
+    "Name": "Reader365",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 366,
+    "Name": "Reader366",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 367,
+    "Name": "Reader367",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 368,
+    "Name": "Reader368",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 369,
+    "Name": "Reader369",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 370,
+    "Name": "Reader370",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 371,
+    "Name": "Reader371",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 372,
+    "Name": "Reader372",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 373,
+    "Name": "Reader373",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 374,
+    "Name": "Reader374",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 375,
+    "Name": "Reader375",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 376,
+    "Name": "Reader376",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 377,
+    "Name": "Reader377",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 378,
+    "Name": "Reader378",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 379,
+    "Name": "Reader379",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 380,
+    "Name": "Reader380",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 381,
+    "Name": "Reader381",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 382,
+    "Name": "Reader382",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 383,
+    "Name": "Reader383",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 384,
+    "Name": "Reader384",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 385,
+    "Name": "Reader385",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 386,
+    "Name": "Reader386",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 387,
+    "Name": "Reader387",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 388,
+    "Name": "Reader388",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 389,
+    "Name": "Reader389",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 390,
+    "Name": "Reader390",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 391,
+    "Name": "Reader391",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 392,
+    "Name": "Reader392",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 393,
+    "Name": "Reader393",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 394,
+    "Name": "Reader394",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 395,
+    "Name": "Reader395",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 396,
+    "Name": "Reader396",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 397,
+    "Name": "Reader397",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 398,
+    "Name": "Reader398",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 399,
+    "Name": "Reader399",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 400,
+    "Name": "Reader400",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 401,
+    "Name": "Reader401",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 402,
+    "Name": "Reader402",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 403,
+    "Name": "Reader403",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 404,
+    "Name": "Reader404",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 405,
+    "Name": "Reader405",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 406,
+    "Name": "Reader406",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 407,
+    "Name": "Reader407",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 408,
+    "Name": "Reader408",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 409,
+    "Name": "Reader409",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 410,
+    "Name": "Reader410",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 411,
+    "Name": "Reader411",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 412,
+    "Name": "Reader412",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 413,
+    "Name": "Reader413",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 414,
+    "Name": "Reader414",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 415,
+    "Name": "Reader415",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 416,
+    "Name": "Reader416",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 417,
+    "Name": "Reader417",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 418,
+    "Name": "Reader418",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 419,
+    "Name": "Reader419",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 420,
+    "Name": "Reader420",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 421,
+    "Name": "Reader421",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 422,
+    "Name": "Reader422",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 423,
+    "Name": "Reader423",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 424,
+    "Name": "Reader424",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 425,
+    "Name": "Reader425",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 426,
+    "Name": "Reader426",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 427,
+    "Name": "Reader427",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 428,
+    "Name": "Reader428",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 429,
+    "Name": "Reader429",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 430,
+    "Name": "Reader430",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 431,
+    "Name": "Reader431",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 432,
+    "Name": "Reader432",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 433,
+    "Name": "Reader433",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 434,
+    "Name": "Reader434",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 435,
+    "Name": "Reader435",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 436,
+    "Name": "Reader436",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 437,
+    "Name": "Reader437",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 438,
+    "Name": "Reader438",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 439,
+    "Name": "Reader439",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 440,
+    "Name": "Reader440",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 441,
+    "Name": "Reader441",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 442,
+    "Name": "Reader442",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 443,
+    "Name": "Reader443",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 444,
+    "Name": "Reader444",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 445,
+    "Name": "Reader445",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 446,
+    "Name": "Reader446",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 447,
+    "Name": "Reader447",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 448,
+    "Name": "Reader448",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 449,
+    "Name": "Reader449",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 450,
+    "Name": "Reader450",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 451,
+    "Name": "Reader451",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 452,
+    "Name": "Reader452",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 453,
+    "Name": "Reader453",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 454,
+    "Name": "Reader454",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 455,
+    "Name": "Reader455",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 456,
+    "Name": "Reader456",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 457,
+    "Name": "Reader457",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 458,
+    "Name": "Reader458",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 459,
+    "Name": "Reader459",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 460,
+    "Name": "Reader460",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 461,
+    "Name": "Reader461",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 462,
+    "Name": "Reader462",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 463,
+    "Name": "Reader463",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 464,
+    "Name": "Reader464",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 465,
+    "Name": "Reader465",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 466,
+    "Name": "Reader466",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 467,
+    "Name": "Reader467",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 468,
+    "Name": "Reader468",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 469,
+    "Name": "Reader469",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 470,
+    "Name": "Reader470",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 471,
+    "Name": "Reader471",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 472,
+    "Name": "Reader472",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 473,
+    "Name": "Reader473",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 474,
+    "Name": "Reader474",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 475,
+    "Name": "Reader475",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 476,
+    "Name": "Reader476",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 477,
+    "Name": "Reader477",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 478,
+    "Name": "Reader478",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 479,
+    "Name": "Reader479",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 480,
+    "Name": "Reader480",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 481,
+    "Name": "Reader481",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 482,
+    "Name": "Reader482",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 483,
+    "Name": "Reader483",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 484,
+    "Name": "Reader484",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 485,
+    "Name": "Reader485",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 486,
+    "Name": "Reader486",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 487,
+    "Name": "Reader487",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 488,
+    "Name": "Reader488",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 489,
+    "Name": "Reader489",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 490,
+    "Name": "Reader490",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 491,
+    "Name": "Reader491",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 492,
+    "Name": "Reader492",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 493,
+    "Name": "Reader493",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Technology"
+  },
+  {
+    "Id": 494,
+    "Name": "Reader494",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 495,
+    "Name": "Reader495",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  },
+  {
+    "Id": 496,
+    "Name": "Reader496",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Politics"
+  },
+  {
+    "Id": 497,
+    "Name": "Reader497",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Business"
+  },
+  {
+    "Id": 498,
+    "Name": "Reader498",
+    "Language": "fr",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 499,
+    "Name": "Reader499",
+    "Language": "hi",
+    "PreferredCategories": [],
+    "PreferredCategory": "Sports"
+  },
+  {
+    "Id": 500,
+    "Name": "Reader500",
+    "Language": "en",
+    "PreferredCategories": [],
+    "PreferredCategory": "World"
+  }
+]

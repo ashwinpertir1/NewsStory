@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.0.31903.59
+# Visual Studio Version 18
+VisualStudioVersion = 18.13.12514.329
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{827E0CD3-B72D-47B6-A68D-7590B98EB39B}"
 EndProject
@@ -30,6 +30,22 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NewsSnap.UnitTests", "tests\NewsSnap.UnitTests\NewsSnap.UnitTests.csproj", "{95C4B3F0-6DBA-4468-A9C2-12553DD7063E}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NewsSnap.IntegrationTests", "tests\NewsSnap.IntegrationTests\NewsSnap.IntegrationTests.csproj", "{27CBFB83-0132-44BB-A0AD-0F442419CA39}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "config", "config", "{8BE232F8-EF85-48F5-B3B3-B5F03D83AD60}"
+	ProjectSection(SolutionItems) = preProject
+		sources.json = sources.json
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "data", "data", "{E685712D-2090-4F11-830E-CA045125D01D}"
+	ProjectSection(SolutionItems) = preProject
+		articles.json = articles.json
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "generated", "generated", "{2D3F5BAA-2808-471F-B23F-C55F597C9898}"
+	ProjectSection(SolutionItems) = preProject
+		interactions.json = interactions.json
+		readers.json = readers.json
+	EndProjectSection
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -189,5 +205,9 @@ Global
 		{A77EFFFC-5360-4D91-88E2-59501E2F83DE} = {07C2787E-EAC7-C090-1BA3-A61EC2A24D84}
 		{95C4B3F0-6DBA-4468-A9C2-12553DD7063E} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
 		{27CBFB83-0132-44BB-A0AD-0F442419CA39} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
+		{2D3F5BAA-2808-471F-B23F-C55F597C9898} = {E685712D-2090-4F11-830E-CA045125D01D}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DC3AAA2E-2320-4CE3-8721-D9952B912F25}
 	EndGlobalSection
 EndGlobal
